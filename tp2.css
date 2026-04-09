@@ -1,0 +1,180 @@
+body{
+   display: flex;
+   flex-direction: column;
+   background-color: white;
+}
+.content1{
+    border-bottom: 2px solid black;
+    height: 70px;
+    margin: auto -0.6%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cercle{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid black;
+    background-color: red;
+}
+.rect1{
+    display: flex;
+    margin-right: -1%;
+}
+.rect{
+    width: 200px;
+    height: 30px;
+    border: 2px solid black;
+    margin-right: 2%;
+    border-radius: 50px;
+    background-color: aqua;
+}
+.content2{
+    display: flex;
+    background-color: white;
+    justify-content: space-around;
+    width: auto;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.part1{
+    width:82%;
+    height: 300px;
+    border: 2px solid black;
+    margin-top: 1%;
+    background:linear-gradient(rgb(47, 29,23,0.45),rgb(47, 29,23,0.45)),url("Images/im1.jpg")center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+.para{
+    width: 70%;
+    text-align: center;
+    line-height: 1.5;
+    color: orange;
+    font-size: 20px;
+}
+.text1{
+    font-size: 45px;
+    font-weight: bold;
+}
+.button1{
+    background-color: orange;
+    color: white;
+    border-radius: 12px;
+    border: 2px solid white;
+    padding: 15px;
+    font-family: arial black;
+}
+.button2{
+      background-color: white;
+    color: orange;
+    border-radius: 12px;
+    border: 2px solid orange;
+    padding: 15px;
+    font-family: arial black;
+}
+.part2{
+    width:10%;
+    height: 10px;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+.part3{
+    margin-top: -1%;
+    display: grid;
+    width: 82%;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15.4px;
+}
+.rect2{
+    height:250px;
+    border: 2px solid black;
+    background-color: beige;
+    padding: 10px;
+}
+.rect2 h2{
+       font-size: 22px;
+}
+.rect2 li{
+          line-height: 1.9;
+}
+.brd{
+     border-radius: 5px;
+}
+.part4{
+    margin-top: -1%;
+    display: flex;
+    width: 82%;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 21.9px;
+}
+.rect3{
+    width: 31.7%;
+    height: 150px;
+    border: 2px solid black;
+     display: flex;
+    align-items: center;
+    flex-direction: column;
+     background: url("Images/apex-fromtherift-primary-3840x2160-seasonal-logo.jpg.adapt.crop191x100.628p.jpg")center/cover;
+}
+.part5{
+    margin-top: -1%;
+    display: flex;
+    width: 82%;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24.8px;
+}
+.rect4{
+    width: 23%;
+    height: 100px;
+    border: 2px solid black;
+}
+.part6{
+    width:82%;
+    height: 250px;
+    border: 2px solid black;
+    margin-top: 1%; 
+}
+.part7{
+    width:10%;
+    height: 10px;
+    border-radius: 4px;
+    margin-top: -1%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 29.4px;
+}
+.cercle1{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+.part8{
+     width:82%;
+    height: 50px;
+    border: 2px solid black;
+    margin-top: 1%;
+}
+@media (max-width : 1025px){
+    .part3{
+    gap: 10.1px;
+}
+.part4{
+    gap: 15.4px;
+}
+.part5{
+    gap: 17.8px;
+}
+.part7{
+    gap: 18.7px;
+}
+}
